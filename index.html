@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://kit.fontawesome.com/184f045a16.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Exo+2:ital,wght@0,100..900;1,100..900&family=New+Amsterdam&family=Tilt+Prism&display=swap" rel="stylesheet">
+    <style>
+
+        /* there will be three sections vertically aligned and sepearated with a line*/
+        
+      
+
+
+        
+
+
+
+
+
+        
+        
+
+    </style>
+
+</head>
+<body>
+    
+    <div class = "logo_container">
+        <img src="img/logo.jpeg" alt="logo" class="logo">
+    </div>
+
+    <div class="nav">
+        <div class = "background_card"></div>
+
+        <ul>
+            <li class="bar"><a href="index.html">Home</a></li>
+            <li class="bar"><a href="Login.html">Login</a></li>
+            <li class="bar"><a href="Register.html">Register</a></li>
+            <li class = "bar"><a href="About.html">About us</a></li>
+        </ul>
+    </div>
+
+    <div  class = "banner-container">
+
+
+        <div class = "banner">
+            <!-- first image will be active -->
+
+            <img src="https://youthvillage.co.za/wp-content/uploads/2014/06/JOB-SEEKER.jpg" alt=""> 
+            <img src="https://static.vecteezy.com/system/resources/previews/000/172/715/original/vector-job-search-via-website.jpg" alt="">
+            <img src="https://www.abrjobs.com/wp-content/uploads/2021/06/searching-for-a-new-job-picjumbo-com-scaled.jpg" alt="">
+            
+        </div>
+        <!-- make arrow -->
+        <button id="prevBtn" onclick="prevSlide()">&#10094;</button>
+        <button id="nextBtn" onclick="nextSlide()">&#10095;</button>
+        <!-- adding dots -->
+         <ul>
+            <!-- <li class="dot" onclick="currentSlide(1)"></li> and also ative -->
+            <li class="dot active" onclick="currentSlide(1)"></li>
+            <li class="dot" onclick="currentSlide(2)"></li>
+            <li class="dot" onclick="currentSlide(3)"></li>
+         </ul>
+    </div>
+    
+    <div class = "search-box">
+        <h1>Search you Job/Match here...</h1>
+        <input type="checkbox" name="checkbox" id="checked">
+        
+        <div class = "search-bar">
+        
+            <input type="text" placeholder="search your job...">
+            <label for="checked" class = "icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </label>
+            <button class="submit" >Search</button>
+        
+        </div>
+    </div>
+    
+    <div class="scroller">
+        <h1>Top Companies</h1>
+        <div class="scroll-items">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.wL7FuK9Wmx-ba9WVGWo-1gAAAA&pid=Api&P=0&h=180" alt="google">
+            
+            <img src="https://tse3.mm.bing.net/th?id=OIP.OXB9Gx2d2siO20z0rgjuGwHaE8&pid=Api&P=0&h=180" alt="microsoft">
+
+            <img src="https://tse3.mm.bing.net/th?id=OIP.ZLrrMmFknWLn2pLBeQbwlgHaHa&pid=Api&P=0&h=180" alt="Meta">
+
+            <img src="https://tse3.mm.bing.net/th?id=OIP.BhAvqPlnLGi436N6VGFwZQHaHa&pid=Api&P=0&h=180" alt="Amazon">
+
+            <img src="https://tse3.mm.bing.net/th?id=OIP.Zm1gzo93hQrA5DnyVYuN4AHaFj&pid=Api&P=0&h=180" alt="IBM">
+
+            <img src="https://tse2.mm.bing.net/th?id=OIP.aMoVSpiXHkBRvQqeHwYfxgHaEq&pid=Api&P=0&h=180" alt="tcs">
+
+            <img src="https://tse4.mm.bing.net/th?id=OIP.IMqSK-5mqzBhNQUColD_2AHaC4&pid=Api&P=0&h=180" alt="infosys">
+
+            <img src="https://tse1.mm.bing.net/th?id=OIP.FvkUc3qTtOsjp4a6LhwZfQHaCH&pid=Api&P=0&h=180" alt="accenture">
+
+            <img src="https://tse1.mm.bing.net/th?id=OIP.0s1ffwS106gU4e8nVko2PQHaEo&pid=Api&P=0&h=180" alt="wipro">
+        </div>
+        
+    </div>
+
+
+
+ 
+    <div class="footer">
+       <div class="section1">
+        <div class="image-section">
+            <img src="img/logo.jpeg" alt="logo" class="logo">
+        </div>
+        <div class="address">
+            <p>Zradr Technologies pvt. ltd. Greater Noida (UP) 201302</p>
+            <a id = "phone" href="+91-9560505775">
+                <i class="fas fa-phone-alt"></i> +91-9560505775
+            </a>
+            <a id = "email" href="mailto: rishidhruv999@gmail.com">
+                <i class="fas fa-envelope"></i> rishidhruv999
+            </a>
+
+
+        </div>
+        <div class="subscribe">
+            <h3>Subscribe to our newsletter</h3>
+            <div class = "email-input">
+                <input type="email" placeholder="Enter your email">
+                <button id = "subscribe"  onclick="Register()">&#10095;</button>    
+            </div>   
+        </div>
+       </div>
+       <div class="section2">
+            
+        <div class="quick-links-1">
+            <h1>Quick Links</h1>
+            <a href="Top compaines">Top companies</a>
+            <a href="Top jobs">Top jobs</a>
+            <a href="Top job seekers">Top job seekers</a>
+            <a href="Top job providers">Top job providers</a>
+
+        </div>
+        <div class="quick-links-2">
+            <a href="About us">About us</a>
+            <a href="Contact us">Contact us</a>
+            <a href="Privacy policy">Privacy policy</a>
+            <a href="Terms and conditions">Terms and conditions</a>
+        </div>
+        <div class="quick-links-3">
+            <a href="FAQ">FAQ</a>
+            <a href="Blog">Blog</a>
+            <a href="Career">Career</a>
+            <a href="Sitemap">Sitemap</a>
+        </div>
+       </div>
+       <div class="section3">
+        <div class="social-media">
+            <a href="https://www.facebook.com/"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.twitter.com/"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="contact-us">
+            <a href="Contact us">Contact us</a>
+            <a href="Privacy policy">Privacy policy</a>
+            <a href="Terms and conditions">Terms and conditions</a>
+            <a href="Sitemap">Sitemap</a>
+        </div>
+        <div class="copy-right">
+            <p>&copy; 2024 Job Portal. All rights reserved.</p>
+        </div>
+       </div>
+       
+    </div>
+     
+    <script src="JS\script.js">
+
+    </script>
+</body>
+</html>
